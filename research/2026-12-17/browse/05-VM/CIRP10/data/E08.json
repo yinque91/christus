@@ -1,0 +1,29 @@
+{
+  "source": "local_Qwen_expression_only",
+  "model": "C:\\Users\\researcher\\Documents\\deepseek-harness\\default-workspace\\moss\\models\\Qwen3.5-9B-Q4_K_M.gguf",
+  "model_hash": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "binary_hash": "5d0ff3669ce28d8c7ca8d91a6e1a9eeef966e3862e44027b007e2e366ad26153",
+  "authority": false,
+  "outcome": "PASS",
+  "response": "[redacted]",
+  "parsed": {
+    "id": 3,
+    "count": 23,
+    "description": "该视觉原型整体呈现高亮度状态，平均灰度值接近白色。空间变化上，图像中心区域亮度显著高于四周，形成由暗向中心逐渐变亮的径向渐变效果，边缘区域相对较暗。",
+    "mean_gray": 0.8057,
+    "contrast": 0.1588,
+    "grid3x3": [
+      0.581,
+      0.583,
+      0.583,
+      0.888,
+      0.902,
+      0.906,
+      0.934,
+      0.941,
+      0.933
+    ]
+  },
+  "seconds": 42.45299999997951,
+  "calls": 1
+}

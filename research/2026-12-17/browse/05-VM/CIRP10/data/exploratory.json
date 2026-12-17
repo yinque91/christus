@@ -1,0 +1,177 @@
+{
+  "disagreement": {
+    "variance_only": 0,
+    "change_only": 19,
+    "before_practice": 16
+  },
+  "details": [
+    {
+      "id": "anon_e3c8c6798a62",
+      "choice": 11,
+      "variance_only": 11,
+      "change_only": 0,
+      "before_practice": 11
+    },
+    {
+      "id": "anon_a140ee901fd5",
+      "choice": 10,
+      "variance_only": 10,
+      "change_only": 0,
+      "before_practice": 11
+    },
+    {
+      "id": "anon_7daa3e3c0c0f",
+      "choice": 4,
+      "variance_only": 4,
+      "change_only": 0,
+      "before_practice": 3
+    },
+    {
+      "id": "anon_247d87cef7f0",
+      "choice": 5,
+      "variance_only": 5,
+      "change_only": 0,
+      "before_practice": 3
+    },
+    {
+      "id": "anon_a62169753431",
+      "choice": 0,
+      "variance_only": 0,
+      "change_only": 0,
+      "before_practice": 3
+    },
+    {
+      "id": "anon_1fd1ec778c1f",
+      "choice": 15,
+      "variance_only": 15,
+      "change_only": 1,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_a00970fcab2e",
+      "choice": 2,
+      "variance_only": 2,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_d0a8d25cbd0a",
+      "choice": 13,
+      "variance_only": 13,
+      "change_only": 1,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_b2486496ff99",
+      "choice": 12,
+      "variance_only": 12,
+      "change_only": 0,
+      "before_practice": 11
+    },
+    {
+      "id": "anon_8b7f97a195cf",
+      "choice": 15,
+      "variance_only": 15,
+      "change_only": 0,
+      "before_practice": 11
+    },
+    {
+      "id": "anon_008b5dbaf9ed",
+      "choice": 15,
+      "variance_only": 15,
+      "change_only": 1,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_f91f431ef15b",
+      "choice": 16,
+      "variance_only": 16,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_68e84bebf9ef",
+      "choice": 5,
+      "variance_only": 5,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_ef77331a2a94",
+      "choice": 14,
+      "variance_only": 14,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_f9a64fcd8a6c",
+      "choice": 3,
+      "variance_only": 3,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_0d272d3b08c8",
+      "choice": 15,
+      "variance_only": 15,
+      "change_only": 1,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_7166039c4f37",
+      "choice": 16,
+      "variance_only": 16,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_1dc522454d35",
+      "choice": 5,
+      "variance_only": 5,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_2dcf063bdbd0",
+      "choice": 14,
+      "variance_only": 14,
+      "change_only": 0,
+      "before_practice": 15
+    },
+    {
+      "id": "anon_c494d2ab6d9a",
+      "choice": 3,
+      "variance_only": 3,
+      "change_only": 0,
+      "before_practice": 15
+    }
+  ],
+  "E08_semantics": {
+    "rowmeans": [
+      0.5823333333333333,
+      0.8986666666666667,
+      0.9359999999999999
+    ],
+    "center": 0.902,
+    "maximum": 0.941,
+    "center_is_brightest": false,
+    "model_output": {
+      "id": 3,
+      "count": 23,
+      "description": "该视觉原型整体呈现高亮度状态，平均灰度值接近白色。空间变化上，图像中心区域亮度显著高于四周，形成由暗向中心逐渐变亮的径向渐变效果，边缘区域相对较暗。",
+      "mean_gray": 0.8057,
+      "contrast": 0.1588,
+      "grid3x3": [
+        0.581,
+        0.583,
+        0.583,
+        0.888,
+        0.902,
+        0.906,
+        0.934,
+        0.941,
+        0.933
+      ]
+    }
+  }
+}

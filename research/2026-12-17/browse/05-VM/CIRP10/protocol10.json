@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "seed": 61993,
+  "pairs": [
+    201,
+    302,
+    403,
+    504
+  ],
+  "steps": 5,
+  "conditioning": "Sight07 transfer-b610cfb3 ordered screen frames 1-24 for learning. Frames 25-40 held out temporally. Inherited audio feature rows processed separately, no temporal alignment asserted.",
+  "scope": "Exploratory single lineage. No inferential significance claims. Do not replace failed seeds. Only engineering checks before freezing code. QEMU network disabled, no user input. All active and random pairs start from the same model, VM reset to same Dillo local page geometry seed. Disclose unequal pixels. No scripted action sequence. First active pair is the beginning of the persisted continuation. Other pairs are matched probes. Restore learned state after real trials for monitoring.",
+  "E01": "Language model disabled. Pass if at least one nonwait action chosen and executed in VM, observable image change and updated model, ledger and core matching, no inference calls.",
+  "E02": "Temporal held-out average 8x5 gray tile next-frame MAE. Learned versus fixed grayscale tile, mean, contrast and change interface with same ridge readout. Pass strictly lower.",
+  "E03": "Same target and sequence. Pass if learned communication MAE lower than both frozen initial communication and independent random messages.",
+  "E04": "Within-frame decisions on identical action options, remove regulation from planning inputs including feedback. Pass if any choice changes and some forecast differs by over 1e-7. Separate attention and retrieval. Not proof of emotion.",
+  "E05": "Hold out a new IDLE window layout, seed 8713, 5 actions. Frozen source codebook versus initial random unit prototypes of identical size on raw screen patch nearest-centroid MSE, lower wins. No globally novel object claim.",
+  "E06": "4 paired seeds, 5 interventions each. Active and efference-blind passive trained on identical observed frames, random trained on its own real interventions. Test identical 16 held-out frames with actions unavailable to all. Strictly lower average MAE than each control on common next-screen target wins. Report realized initial pairing and costs.",
+  "E07": "Additional archive pass over 64 chronological screenshots (two Sight07 runs and transfer sequence), save/load midpoint. Exact state restoration and earlier probe reconstruction drift <=10% relative plus at least one changed prediction on later evidence. No wall-time claim.",
+  "E08": "After off-phase, local Qwen receives derived nonprivate concept descriptors only. Require correct learned integer ID and exact count plus Chinese expression, no control path. Missing model or resources NOT TESTED.",
+  "E09": "Recompute selected action from saved numeric pre-action state and pixels, identical for all successful active decisions. Report tie counts, intervention effects and fixed constraints. No emergence inference.",
+  "E10": "For 8 anchor frames compare normalized transmitted codes early and late. Remaining median cosine >=0.8 plus at least one nonzero learned link change and improvement over frozen E03.",
+  "P8": "Separate bounded ongoing monitor on branch. Save every input, state, packet and choice, stop on low disk, failures or user STOP. Every algorithmic event remains unclassified without further evidence."
+}
