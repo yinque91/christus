@@ -1,0 +1,8 @@
+from init6 import *
+import time
+files=[*root.rglob('*.py'),*root.glob('phaseXI/*'),root/'SHA256SUMS_XI.txt',root/'pilotXII.json',root/'pilot2XII.json',root/'CHRISTUS长期研究总纲.md']
+put('PROTOCOL_XII.json',dict(code={p.relative_to(root).as_posix():sha(p) for p in files},time=time.time(),parents=list(range(161000,161032)),seeds=list(range(191100,191132)),budget=32,
+ design='From 5037. 32 opportunities without sensory input, labels or clock, 220 experienced records per copy. Active uses inherited RLS direction, wait zero, conservative worst of two historical halves, unconditional weights, peer cue, permuted transitions, random matched count/schedule and full projection controls. Calibration on first historical triplet 184 prefix only, no new formal outcomes. All silence completed before evaluation generation. Activity defined as update norm >1e-10. No autonomous initiation claim if universal activity or inactivity. No inference of intentionality from switching.',
+ test='24 fresh held probes before feedback. Same inputs also used in separate continuous rollout four arms 8 ordinary, 8 altered couplings, 8 return. Five-action mean risk MSE/(1+MSE). Positive is comparator minus active. held vs wait, ordered vs shuffled, practice vs wait, selective vs random, adapt vs wait on change, retain vs wait on return. Require all six positive corrected endpoints for joint success.',
+ stats='32 maximum unique inherited blocks, mean across 3 siblings. Two-sided exact sign excluding ties <=1e-12, Bonferroni six. At 32 untied pairs 24 wins threshold ~.825 power for p=.80. 95% unadjusted t intervals. No exclusions or sample extension. STOP or PAUSEXII between seeds. CPU low priority only, 450MiB output bound, 7GiB disk 900MiB memory guards. No original writes.'))
+

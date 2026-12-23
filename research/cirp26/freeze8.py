@@ -1,0 +1,23 @@
+from run8 import *
+ds=[endpoints(scoreA(load8('A','pilot',n)),scoreB(load8('B','pilot',n))) for n in pilots]
+power={}
+for k in ds[0]:
+ x=np.array([v[k] for v in ds])
+ power[k]=dict(pilot=x,sd=x.std(ddof=1),roughN=int(np.ceil((3.53*x.std(ddof=1)/abs(x.mean()))**2)) if x.mean() else None)
+files=[p for p in root.rglob('*.py') if 'CIRP15-' not in p.as_posix() and '__pycache__' not in p.parts]
+files.extend([root/'SHA256SUMS_VII.txt',root/'ORIGIN_VIII.json',root/'CIRP15-A/E20.json']+[statepath(i) for i in range(32)])
+code={f.relative_to(root).as_posix():sha(f) for f in files}
+cfg=dict(phase='CIRP15 Phase VIII',time=time.time(),code=code,calibration=power,discovery=list(range(151008,151040)),confirmation=list(range(152000,152032)),parents='32 distinct inherited parents per set, indexed n modulo 32. Shared ancestry, never pool. C independently trains with no mutable input from A/B, only immutable historical states and code. Fresh contexts, confirm H->Z active held, different interference and held core domain.',
+ sample='3 pilots excluded. 32 unique longitudinal branches cap the paired blocks. Two-sided exact sign rejection at 24 wins or more (no ties, .05/7); power .825 at win probability .80. Pilot normal approximations unstable. If weak or null, do not claim equivalence; no sample extension by cloning.',
+ statistics='C confirmation only. Seven predeclared paired mean differences per endpoints(), beneficial positive, exact sign test remove exact ties; family .05/7; unadjusted descriptive 95% t intervals df31. Both E23 endpoints must pass for joint success. Discovery shown separately; require direction replicated. Do not substitute alternatives. No exclusions. Stop after 32 per set, STOP8 PAUSE8 or resource protection. CPU one BLAS thread idle priority; RAM/commit >=900MiB C>=7GiB total new branch outputs <=750MiB.',
+ E20='82 past hits audit only, frozen formulas and ordered logged feedback, scores, exact/cell duplicates, decay ESS, no inferred independence count',
+ E21='100 evidence presentations per arm except E first ten, 12 replicates. Primary mean Brier against latent hypothesis across A,C,H for inherited 0.93 vs learned. Equal odds. Fixed window, Bayesian, hazard and random comparators. Final confidence compared A/B and H separately.',
+ E22='Train recurrent gate or parameter-matched direct predictor on 80 batches x 64 x 36; future independent sensor loss only. Primary transfer sensor MSE initial vs trained, average 8 conditions. Train traces and frozen estimates, state shuffled, 5-event memory. Both corrected beliefs and retained valid knowledge required.',
+ E23='90 observations and 12 paired streams/class with matched initial anomaly after 20 shared observations. Primary post-incident Brier B,D and H (H from return step 65), separately A,F. Correct-state confidence>.75 two successive steps, censor at horizon+1. False overthrow is any correct-state posterior<.25 after incident. Nuisance probability .20 then .27 in transfer. Hidden mechanism IDs never passed.',
+ E24='New 16+28 menus. Primary successful/high-trust counterexample hits per 28 steps, learned vs count. Pre: previous 3 MSE<4 and old weight>.75. Scope and denominator matter. C uses different mask prevalence. Count, random, unweighted, planner, reliability permutation, initial untrained gates, no core, replay, VII. Identical external input history ablation diagnostic only.',
+ E25='Inherited 144 observations then 72 new matched and 24 held with online context and no weight changes. 20-unit CPU recurrent models; primary frozen minimal after historical pretraining minus plastic held all-action MSE. Ordinary and fixed random, Probe, sensory downstream and gradual additions. Equal interaction cap; optimizer active work and architecture not identical.',
+ E26='Continue 288 historical steps per branch, 8 blocks 24,24,24,24,72,24,24,24. Stage 5 interference; relapse means dependence on held cue increases from end block 4 to block 6. Compare original minus learned paired indicator. Old loss increase >10% from 2 to 8. Restore, suppress and permute old prediction without retraining. No change labels or resets.',
+ E27='Monitor only, first qualifying hit and next prediction, changes of selection after removal of episode history, variation in gate after training, relapse/context. No new-method claim from fixed policy or parameter shift. Confirmatory candidate requires same objective on C and exclusion of algorithmic explanations. No LM or online interaction.',
+ status='research, no production upgrade')
+put('PROTOCOL_VIII.json',cfg)
+print(sha(root/'PROTOCOL_VIII.json'),power)
