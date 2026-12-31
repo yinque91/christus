@@ -1,0 +1,781 @@
+{
+  "pairs": [
+    {
+      "case": "10-27662",
+      "exploratory": false,
+      "active": [
+        2,
+        2
+      ],
+      "tiles": [
+        0,
+        0
+      ],
+      "supply": [
+        1.028528753192501,
+        1.0285287531956602
+      ],
+      "objects": [
+        0.0,
+        0.0
+      ],
+      "peer": [
+        0.0,
+        0.0
+      ],
+      "reserve": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "10-30124",
+      "exploratory": false,
+      "active": [
+        24,
+        24
+      ],
+      "tiles": [
+        0,
+        0
+      ],
+      "supply": [
+        1.3190208170919853,
+        1.3190208169297921
+      ],
+      "objects": [
+        0.0,
+        0.0
+      ],
+      "peer": [
+        0.0008114767423032406,
+        0.0008114769430493723
+      ],
+      "reserve": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "10-30803",
+      "exploratory": false,
+      "active": [
+        430,
+        416
+      ],
+      "tiles": [
+        0,
+        8
+      ],
+      "supply": [
+        2.2828295484593077,
+        2.2643874486845834
+      ],
+      "objects": [
+        0.0,
+        0.0
+      ],
+      "peer": [
+        -1.1571285184652965e-05,
+        -5.64256441283729e-05
+      ],
+      "reserve": [
+        0.28467760619937565,
+        0.28390479557066806
+      ]
+    },
+    {
+      "case": "10-31053",
+      "exploratory": true,
+      "active": [
+        512,
+        512
+      ],
+      "tiles": [
+        0,
+        0
+      ],
+      "supply": [
+        2.7128189585193265,
+        2.7128190378517405
+      ],
+      "objects": [
+        0.0,
+        0.0
+      ],
+      "peer": [
+        0.0,
+        0.0
+      ],
+      "reserve": [
+        0.48408921807748073,
+        0.48419745768511857
+      ]
+    },
+    {
+      "case": "11-27662",
+      "exploratory": false,
+      "active": [
+        130,
+        130
+      ],
+      "tiles": [
+        0,
+        0
+      ],
+      "supply": [
+        1.4333788837350032,
+        1.4333788825554497
+      ],
+      "objects": [
+        0.0,
+        0.0
+      ],
+      "peer": [
+        0.0,
+        0.0
+      ],
+      "reserve": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "11-29927",
+      "exploratory": false,
+      "active": [
+        318,
+        318
+      ],
+      "tiles": [
+        0,
+        1
+      ],
+      "supply": [
+        1.9753207411619407,
+        1.9775720854967331
+      ],
+      "objects": [
+        0.0,
+        0.0
+      ],
+      "peer": [
+        -0.0008114767423032407,
+        -0.0009002311503300506
+      ],
+      "reserve": [
+        0.10954536381463739,
+        0.11257527857091006
+      ]
+    },
+    {
+      "case": "11-31645",
+      "exploratory": false,
+      "active": [
+        264,
+        295
+      ],
+      "tiles": [
+        0,
+        221
+      ],
+      "supply": [
+        1.5534570995476997,
+        2.021043641426935
+      ],
+      "objects": [
+        -0.00073532768082086,
+        9.595887473557317
+      ],
+      "peer": [
+        0.09530747217957146,
+        -0.255330168588823
+      ],
+      "reserve": [
+        0.015443724219984979,
+        6.442260937981218
+      ]
+    },
+    {
+      "case": "11-31868",
+      "exploratory": true,
+      "active": [
+        391,
+        390
+      ],
+      "tiles": [
+        0,
+        0
+      ],
+      "supply": [
+        1.959406478277054,
+        1.9577157694355647
+      ],
+      "objects": [
+        -0.0007353276808208602,
+        -0.000904360251415012
+      ],
+      "peer": [
+        0.09530747217957146,
+        0.09809304693793204
+      ],
+      "reserve": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "scene": "home",
+      "arm": "origin",
+      "objectEnergy": -0.0007353276808208602,
+      "incoming": 0,
+      "outgoing": 64,
+      "reserve": 0.14405699894704016
+    },
+    {
+      "scene": "home",
+      "arm": "A31932",
+      "objectEnergy": -0.001015462208476752,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.14556626667412723
+    },
+    {
+      "scene": "home",
+      "arm": "B31932",
+      "objectEnergy": -0.0010135012491104959,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.14555522437369126
+    },
+    {
+      "scene": "home",
+      "arm": "A32094",
+      "objectEnergy": -0.0011505102336662031,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.1460122698590375
+    },
+    {
+      "scene": "home",
+      "arm": "B32094",
+      "objectEnergy": -0.0011419943270150838,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.14597642140406636
+    },
+    {
+      "scene": "home",
+      "arm": "A32768",
+      "objectEnergy": 17.826175332375602,
+      "incoming": 5,
+      "outgoing": 48,
+      "reserve": 16.366012967998103
+    },
+    {
+      "scene": "home",
+      "arm": "B32768",
+      "objectEnergy": 12.84142227297035,
+      "incoming": 4,
+      "outgoing": 49,
+      "reserve": 11.474827809391428
+    },
+    {
+      "scene": "home",
+      "arm": "A35072",
+      "objectEnergy": -0.0017488549568741877,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14861103986564103
+    },
+    {
+      "scene": "home",
+      "arm": "B35072",
+      "objectEnergy": -0.001536550643674263,
+      "incoming": 0,
+      "outgoing": 64,
+      "reserve": 0.14862742941182447
+    },
+    {
+      "scene": "swap4",
+      "arm": "origin",
+      "objectEnergy": -0.0009827306807515853,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.14630931732482103
+    },
+    {
+      "scene": "swap4",
+      "arm": "A31932",
+      "objectEnergy": -0.0012022986192574026,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.1474967986017345
+    },
+    {
+      "scene": "swap4",
+      "arm": "B31932",
+      "objectEnergy": -0.001200698326934737,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.14748600627935549
+    },
+    {
+      "scene": "swap4",
+      "arm": "A32094",
+      "objectEnergy": -0.0013157696567943755,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.147934705334262
+    },
+    {
+      "scene": "swap4",
+      "arm": "B32094",
+      "objectEnergy": -0.0013087787947670454,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.14789981972427185
+    },
+    {
+      "scene": "swap4",
+      "arm": "A32768",
+      "objectEnergy": -0.0008052036947987014,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.1457399799249499
+    },
+    {
+      "scene": "swap4",
+      "arm": "B32768",
+      "objectEnergy": -0.0008647146074339061,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.1458258083594202
+    },
+    {
+      "scene": "swap4",
+      "arm": "A35072",
+      "objectEnergy": -0.0019707022261497647,
+      "incoming": 0,
+      "outgoing": 60,
+      "reserve": 0.15103061565676168
+    },
+    {
+      "scene": "swap4",
+      "arm": "B35072",
+      "objectEnergy": -0.0015578170299194597,
+      "incoming": 0,
+      "outgoing": 58,
+      "reserve": 0.1505860501646332
+    },
+    {
+      "scene": "swap5",
+      "arm": "origin",
+      "objectEnergy": -0.0013831814485082729,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14624566037457915
+    },
+    {
+      "scene": "swap5",
+      "arm": "A31932",
+      "objectEnergy": -0.0016814381173453005,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14735409130723903
+    },
+    {
+      "scene": "swap5",
+      "arm": "B31932",
+      "objectEnergy": -0.0016791998416019137,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14734403609180666
+    },
+    {
+      "scene": "swap5",
+      "arm": "A32094",
+      "objectEnergy": -0.001832203157178048,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.1477733399013427
+    },
+    {
+      "scene": "swap5",
+      "arm": "B32094",
+      "objectEnergy": -0.0018227680416166875,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14774067657344
+    },
+    {
+      "scene": "swap5",
+      "arm": "A32768",
+      "objectEnergy": -0.001156137072091683,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14572535492363217
+    },
+    {
+      "scene": "swap5",
+      "arm": "B32768",
+      "objectEnergy": -0.0011839697026116655,
+      "incoming": 0,
+      "outgoing": 64,
+      "reserve": 0.14585354820638174
+    },
+    {
+      "scene": "swap5",
+      "arm": "A35072",
+      "objectEnergy": -0.0025892509432958516,
+      "incoming": 0,
+      "outgoing": 66,
+      "reserve": 0.15068759816648564
+    },
+    {
+      "scene": "swap5",
+      "arm": "B35072",
+      "objectEnergy": -0.002245875323432708,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.15049727728343282
+    },
+    {
+      "scene": "world2",
+      "arm": "origin",
+      "objectEnergy": -251.9509840697906,
+      "incoming": 0,
+      "outgoing": 96,
+      "reserve": 2496.0005572963632
+    },
+    {
+      "scene": "world2",
+      "arm": "A31932",
+      "objectEnergy": -249.04865849550177,
+      "incoming": 0,
+      "outgoing": 96,
+      "reserve": 2495.9580407264775
+    },
+    {
+      "scene": "world2",
+      "arm": "B31932",
+      "objectEnergy": -249.0761238498132,
+      "incoming": 0,
+      "outgoing": 96,
+      "reserve": 2495.9582511957833
+    },
+    {
+      "scene": "world2",
+      "arm": "A32094",
+      "objectEnergy": -251.56539155296434,
+      "incoming": 0,
+      "outgoing": 55,
+      "reserve": 2536.832699824004
+    },
+    {
+      "scene": "world2",
+      "arm": "B32094",
+      "objectEnergy": -251.8165115741411,
+      "incoming": 0,
+      "outgoing": 55,
+      "reserve": 2536.8701886552544
+    },
+    {
+      "scene": "world2",
+      "arm": "A32768",
+      "objectEnergy": -254.56639109272578,
+      "incoming": 0,
+      "outgoing": 55,
+      "reserve": 2545.974193091971
+    },
+    {
+      "scene": "world2",
+      "arm": "B32768",
+      "objectEnergy": -253.5873135783467,
+      "incoming": 0,
+      "outgoing": 55,
+      "reserve": 2546.548734136562
+    },
+    {
+      "scene": "world2",
+      "arm": "A35072",
+      "objectEnergy": -241.3665711018773,
+      "incoming": 0,
+      "outgoing": 96,
+      "reserve": 2495.8672041780524
+    },
+    {
+      "scene": "world2",
+      "arm": "B35072",
+      "objectEnergy": -243.86255161887803,
+      "incoming": 0,
+      "outgoing": 96,
+      "reserve": 2495.871567222153
+    },
+    {
+      "scene": "world1",
+      "arm": "origin",
+      "objectEnergy": -0.0008315529491485587,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2235301128548914
+    },
+    {
+      "scene": "world1",
+      "arm": "A31932",
+      "objectEnergy": -0.0008509138738149616,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2231344612538733
+    },
+    {
+      "scene": "world1",
+      "arm": "B31932",
+      "objectEnergy": -0.000850790748105997,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2231372894484134
+    },
+    {
+      "scene": "world1",
+      "arm": "A32094",
+      "objectEnergy": -0.0008636920226747155,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2230570802629332
+    },
+    {
+      "scene": "world1",
+      "arm": "B32094",
+      "objectEnergy": -0.0008630315956797556,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2230660305561063
+    },
+    {
+      "scene": "world1",
+      "arm": "A32768",
+      "objectEnergy": -0.0008136857689084551,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2237006889995958
+    },
+    {
+      "scene": "world1",
+      "arm": "B32768",
+      "objectEnergy": -0.0008134353116511216,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2235002219134588
+    },
+    {
+      "scene": "world1",
+      "arm": "A35072",
+      "objectEnergy": -0.0009036142014934071,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.223169494065875
+    },
+    {
+      "scene": "world1",
+      "arm": "B35072",
+      "objectEnergy": -0.000872051652041511,
+      "incoming": 0,
+      "outgoing": 25,
+      "reserve": 1.2223343543892207
+    },
+    {
+      "scene": "world3",
+      "arm": "origin",
+      "objectEnergy": -0.014943580919299251,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.8049985143985225
+    },
+    {
+      "scene": "world3",
+      "arm": "A31932",
+      "objectEnergy": -0.014819134070260618,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.809248154357906
+    },
+    {
+      "scene": "world3",
+      "arm": "B31932",
+      "objectEnergy": -0.014820134928839473,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.8092703869945023
+    },
+    {
+      "scene": "world3",
+      "arm": "A32094",
+      "objectEnergy": -0.014741726735657022,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.8090859392268535
+    },
+    {
+      "scene": "world3",
+      "arm": "B32094",
+      "objectEnergy": -0.014746121267466172,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.809116139107746
+    },
+    {
+      "scene": "world3",
+      "arm": "A32768",
+      "objectEnergy": -0.015054748396487239,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.8091686430780888
+    },
+    {
+      "scene": "world3",
+      "arm": "B32768",
+      "objectEnergy": -0.015036063458750097,
+      "incoming": 0,
+      "outgoing": 61,
+      "reserve": 0.8058006361488733
+    },
+    {
+      "scene": "world3",
+      "arm": "A35072",
+      "objectEnergy": -0.014524363148151006,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.8021020984424493
+    },
+    {
+      "scene": "world3",
+      "arm": "B35072",
+      "objectEnergy": -0.014688999456426082,
+      "incoming": 0,
+      "outgoing": 62,
+      "reserve": 0.8084790035979317
+    },
+    {
+      "scene": "refreshed",
+      "arm": "origin",
+      "objectEnergy": -0.0007353054177041576,
+      "incoming": 0,
+      "outgoing": 64,
+      "reserve": 0.14405743452169004
+    },
+    {
+      "scene": "refreshed",
+      "arm": "A31932",
+      "objectEnergy": -0.001015441402493576,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.14556672128340403
+    },
+    {
+      "scene": "refreshed",
+      "arm": "B31932",
+      "objectEnergy": -0.0010134803155687972,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.1455556785215222
+    },
+    {
+      "scene": "refreshed",
+      "arm": "A32094",
+      "objectEnergy": -0.0011504890065798256,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.14601273366570103
+    },
+    {
+      "scene": "refreshed",
+      "arm": "B32094",
+      "objectEnergy": -0.0011419731598293701,
+      "incoming": 0,
+      "outgoing": 63,
+      "reserve": 0.14597688504234227
+    },
+    {
+      "scene": "refreshed",
+      "arm": "A32768",
+      "objectEnergy": 17.833941963626106,
+      "incoming": 5,
+      "outgoing": 48,
+      "reserve": 16.37359307838904
+    },
+    {
+      "scene": "refreshed",
+      "arm": "B32768",
+      "objectEnergy": 12.845648478354883,
+      "incoming": 4,
+      "outgoing": 49,
+      "reserve": 11.478954643464599
+    },
+    {
+      "scene": "refreshed",
+      "arm": "A35072",
+      "objectEnergy": -0.0017488057959330157,
+      "incoming": 0,
+      "outgoing": 65,
+      "reserve": 0.14861147189596965
+    },
+    {
+      "scene": "refreshed",
+      "arm": "B35072",
+      "objectEnergy": -0.0015364968398128562,
+      "incoming": 0,
+      "outgoing": 64,
+      "reserve": 0.14862780188243396
+    }
+  ],
+  "episodes": [
+    [
+      83,
+      268,
+      0,
+      -3.675402936125581e-05,
+      -1.0519286221690841e-05,
+      0.6333286039248628,
+      0.0
+    ],
+    [
+      359,
+      360,
+      0,
+      -1.5409518128816752e-06,
+      0.0,
+      0.00022347684797710643,
+      0.0008990859825059403
+    ],
+    [
+      31869,
+      31932,
+      0,
+      -0.009655959514726236,
+      -0.0007353276808208602,
+      2.4910734125269778e-05,
+      0.12125221280853732
+    ],
+    [
+      55158,
+      55212,
+      0,
+      -0.007352285054504776,
+      -0.0001852691629431981,
+      1.946618919224774e-05,
+      0.043573702624015186
+    ],
+    [
+      55271,
+      55385,
+      0,
+      -0.052344201535103045,
+      -0.005869652345949371,
+      0.12217237478571903,
+      0.0
+    ]
+  ]
+}
